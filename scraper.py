@@ -6,8 +6,8 @@ import pytz
 
 # Links til holdturneringerne. Indsæt det andet holds link som det andet element.
 turnerings_urls = [
-    'https://www.bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#4,42026,15478,4006,4000,,,,',
-    'https://www.bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#4,42026,15477,4006,4000,,,,',
+    'https://www.bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#4,42026,15741,4006,4000,,,,',
+    'https://www.bordtennisportalen.dk/DBTU/HoldTurnering/Stilling/#4,42026,15742,4006,4000,,,,',
 ]
 
 
